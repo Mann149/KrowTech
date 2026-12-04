@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KrowTech — Web Development &amp; Digital Solutions</title>
+<meta name="description" content="KrowTech is an independent digital studio building fast, functional websites, UI/UX design and custom web applications.">
+<meta name="theme-color" content="#1c1c1c">
+<link rel="canonical" href="https://krowtech.id/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KrowTech — Web Development & Digital Solutions">
+<meta property="og:description" content="Design that thinks. Development that delivers.">
+<meta property="og:url" content="https://krowtech.id/">
+<meta property="og:image" content="https://krowtech.id/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="nav__bar">
+    <a class="nav__logo" href="#top" aria-label="KrowTech home"><img src="assets/logo.png" alt="KrowTech" width="48" height="48"></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#services">Services</a><a href="#studio">Studio</a><a href="#work">Work</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav__cta" href="#contact">Let's build <span aria-hidden="true">↗</span></a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+  <nav class="nav__mobile" id="mobile-menu" aria-label="Mobile">
+    <a href="#services">Services</a><a href="#studio">Studio</a><a href="#work">Work</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    <a href="#contact" class="nav__mobile-cta">Let's build ↗</a>
+  </nav>
+</header>
+
+<main>
+  <div class="cats" role="tablist" aria-label="Filter projects" id="cats">
+    <button role="tab" class="cat is-active" data-filter="all" aria-selected="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      <span><i>01 —</i> All Work</span></button>
+    <button role="tab" class="cat" data-filter="uiux" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg>
+      <span><i>02 —</i> UI/UX Design</span></button>
+    <button role="tab" class="cat" data-filter="web" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg>
+      <span><i>03 —</i> Web Development</span></button>
+    <button role="tab" class="cat" data-filter="digital" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+      <span><i>04 —</i> Digital Solutions</span></button>
+  </div>
+
+  <section id="work" class="grid" aria-label="Selected work" aria-live="polite"></section>
+  <p class="grid__note">Projects shown are concept placeholders, not completed client work.</p>
+
+  <section id="services" class="dark services">
+    <div class="wrap">
+      <p class="label reveal">KrowTech / Digital Studio</p>
+      <h2 class="display reveal">Design that thinks.<br>Development that delivers.</h2>
+      <div class="svc-list">
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg>
+          <span class="svc__n">01 —</span><h3>Web Development</h3>
+          <p>Modern websites built for performance, scalability, responsiveness, and business growth.</p>
+        </article>
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg>
+          <span class="svc__n">02 —</span><h3>UI/UX Design</h3>
+          <p>Interfaces designed around people, usability, clarity, and purpose.</p>
+        </article>
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+          <span class="svc__n">03 —</span><h3>Digital Solutions</h3>
+          <p>Custom web applications and digital experiences designed around real business needs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" class="about">
+    <div class="wrap">
+      <p class="label reveal">Small team. Big ideas.</p>
+      <p class="about__text reveal">KrowTech is an independent digital studio focused on building modern websites and digital experiences that are fast, functional and designed to make an impact.</p>
+    </div>
+  </section>
+
+  <section id="team" class="team">
+    <div class="wrap">
+      <p class="label reveal">Team / 03</p>
+      <ul class="team__list">
+        <li class="reveal"><span>01</span><h3>Ade</h3><p>Co-Founder · Web Developer</p></li>
+        <li class="reveal"><span>02</span><h3>Nico</h3><p>Co-Founder · Web Developer</p></li>
+        <li class="reveal"><span>03</span><h3>Farel</h3><p>Marketing · Content &amp; Creative</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="dark cta">
+    <div class="wrap">
+      <p class="label reveal">Have something in mind?</p>
+      <h2 class="cta__title reveal">Let's make<br>it real.</h2>
+      <div class="cta__row reveal">
+        <a class="btn" href="mailto:hello@krowtech.id?subject=New%20project%20with%20KrowTech">Start a project <span aria-hidden="true">↗</span></a>
+        <a class="cta__mail" href="mailto:hello@krowtech.id">hello@krowtech.id</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="assets/logo.png" alt="KrowTech" width="56" height="56" loading="lazy">
+      <p><strong>KrowTech.id</strong><br>Web Development &amp; Digital Solutions</p>
+    </div>
+    <nav aria-label="Footer"><h4>Navigate</h4><a href="#services">Services</a><a href="#studio">Studio</a><a href="#work">Work</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Social"><h4>Social</h4>
+      <a href="https://instagram.com/krowtech.id" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://tiktok.com/@krowtech.id" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://github.com/krowtech" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:hello@krowtech.id">Email</a></nav>
+  </div>
+  <p class="wrap footer__copy">© 2026 KrowTech. All rights reserved.</p>
+</footer>
+
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
